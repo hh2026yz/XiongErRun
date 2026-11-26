@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.0.0.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "XiongErRun", "XiongErRun.vcxproj", "{8A2E1C64-5C8B-4E52-9F1B-2C7D3A9E5B41}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8A2E1C64-5C8B-4E52-9F1B-2C7D3A9E5B41}.Debug|x64.ActiveCfg = Debug|x64
+		{8A2E1C64-5C8B-4E52-9F1B-2C7D3A9E5B41}.Debug|x64.Build.0 = Debug|x64
+		{8A2E1C64-5C8B-4E52-9F1B-2C7D3A9E5B41}.Release|x64.ActiveCfg = Release|x64
+		{8A2E1C64-5C8B-4E52-9F1B-2C7D3A9E5B41}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B3C5D7E9-1A2B-4C6D-8E0F-2A4B6C8D0E1F}
+	EndGlobalSection
+EndGlobal
